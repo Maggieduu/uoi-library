@@ -1,0 +1,27 @@
+{
+  "name": "vue-ib-pyp-library",
+  "version": "1.0.0",
+  "description": "IB PYP UOI 在线图书馆 Vue版本",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "vue",
+    "library",
+    "ib",
+    "pyp"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.6.2",
+    "vite": "^4.5.3"
+  }
+}
